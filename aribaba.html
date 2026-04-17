@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARIBA BUILDCON | Interior Design</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  line-height:1.6;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  background:#111;
+  color:#fff;
+}
+
+nav h1{
+  color:#f4c542;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+nav ul li{
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center/cover;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h2{
+  font-size:48px;
+}
+
+.hero button{
+  padding:10px 20px;
+  margin-top:20px;
+  border:none;
+  background:#f4c542;
+  cursor:pointer;
+}
+
+/* SERVICES */
+.services{
+  padding:50px;
+  text-align:center;
+}
+
+.service-box{
+  display:flex;
+  justify-content:space-around;
+  margin-top:30px;
+}
+
+.card{
+  width:30%;
+  padding:20px;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+/* PORTFOLIO */
+.portfolio{
+  padding:50px;
+  background:#f4f4f4;
+}
+
+.portfolio h2{
+  text-align:center;
+}
+
+.images{
+  display:flex;
+  gap:20px;
+  margin-top:20px;
+}
+
+.images img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+
+/* PROCESS */
+.process{
+  padding:50px;
+  text-align:center;
+}
+
+.steps{
+  display:flex;
+  justify-content:space-around;
+  margin-top:30px;
+}
+
+/* CONTACT */
+.contact{
+  padding:50px;
+  background:#111;
+  color:white;
+  text-align:center;
+}
+
+input, textarea{
+  width:80%;
+  padding:10px;
+  margin:10px;
+}
+
+button{
+  padding:10px 20px;
+  background:#f4c542;
+  border:none;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:10px;
+  background:#000;
+  color:white;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>ARIBA BUILDCON</h1>
+  <ul>
+    <li>Home</li>
+    <li>Services</li>
+    <li>Portfolio</li>
+    <li>Contact</li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Design Your Dream Space</h2>
+    <p>Modern Interiors | Luxury Designs | Turnkey Projects</p>
+    <button>Get Free Consultation</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <h2>Our Services</h2>
+  <div class="service-box">
+    <div class="card">
+      <h3>Full Home Interiors</h3>
+      <p>Complete interior solutions for your home.</p>
+    </div>
+
+    <div class="card">
+      <h3>Modular Kitchen</h3>
+      <p>Modern & space-saving kitchen designs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Luxury Interiors</h3>
+      <p>Premium designs tailored for elegance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+  <h2>Our Projects</h2>
+  <div class="images">
+    <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154">
+    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3">
+    <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e">
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div>
+      <h3>1. Consultation</h3>
+      <p>Discuss your requirements</p>
+    </div>
+
+    <div>
+      <h3>2. Design</h3>
+      <p>We create 3D designs</p>
+    </div>
+
+    <div>
+      <h3>3. Execution</h3>
+      <p>We build your dream space</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact Us</h2>
+  <p>Call: 9650249028</p>
+
+  <input type="text" placeholder="Your Name"><br>
+  <input type="email" placeholder="Your Email"><br>
+  <textarea placeholder="Your Message"></textarea><br>
+
+  <button>Submit</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 ARIBA BUILDCON | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
